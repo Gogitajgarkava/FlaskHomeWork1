@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>რეგისტრაცია</title>
+</head>
+<body>
+    <div class="container">
+        <h1>მომხმარებლის მონაცემები</h1>
+        
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form method="POST">
+            <input type="text" name="name" placeholder="სახელი" required>
+            <input type="text" name="surname" placeholder="გვარი" required>
+            <input type="number" name="age" placeholder="ასაკი" required>
+            <input type="email" name="email" placeholder="ელ-ფოსტა" required>
+            
+            <select name="language">
+                <option value="ka">ქართული</option>
+                <option value="en">English</option>
+            </select>
+            
+            <button type="submit">გაგზავნა</button>
+        </form>
+    </div>
+</body>
+</html>

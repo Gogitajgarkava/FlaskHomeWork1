@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>შედეგი</title>
+</head>
+<body>
+    <div class="container">
+        <h2>{{ greeting }}</h2>
+        <div class="result-box">
+            <p><strong>სრული სახელი:</strong> {{ data.full_name }}</p>
+            <p><strong>ასაკობრივი ჯგუფი:</strong> {{ data.age_group }}</p>
+            <p><strong>დომენი:</strong> {{ data.email_domain }}</p>
+            <p><strong>სახელის სიგრძე:</strong> {{ data.name_length }} სიმბოლო</p>
+            <p><strong>სახელის პირველი ასო:</strong> {{ data.first_letter }}</p>
+        </div>
+        <br>
+        <a href="/">უკან დაბრუნება</a>
+    </div>
+</body>
+</html>
